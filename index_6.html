@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>体質チェック</title>
+  <style>
+    body {
+      font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+      background: linear-gradient(180deg, #f5efe6, #efe3d0);
+      margin: 0;
+      padding: 20px;
+      color: #3b2f2f;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+      letter-spacing: 4px;
+    }
+    header {
+      margin-bottom: 32px;
+    }
+    .section {
+      background: rgba(255,255,255,0.85);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .section h2 {
+      margin-top: 0;
+      font-size: 18px;
+      border-left: 6px solid #8b5e3c;
+      padding-left: 8px;
+      color: #5a3e2b;
+    }
+    label {
+      display: block;
+      margin: 8px 0;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      background: linear-gradient(90deg, #8b5e3c, #b08968);
+      color: #fff;
+      border: none;
+      border-radius: 24px;
+      cursor: pointer;
+      letter-spacing: 2px;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    .result {
+      margin-top: 20px;
+      background: #fffaf3;
+      padding: 18px;
+      border-radius: 12px;
+      font-size: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+
+<header style="text-align:center;margin-bottom:32px;">
+  <div style="display:inline-flex;align-items:center;gap:16px;">
+    <img src="mizutoki.png" alt="みずとき ロゴ" style="width:64px;height:auto;">
+    <div>
+      <div style="font-size:28px;font-weight:bold;letter-spacing:2px;">みずとき</div>
+      <div style="font-size:12px;color:#666;">体質セルフチェック</div>
+    </div>
+  </div>
+</header>
+
+
+
+<div class="section" data-type="気虚">
+  <h2>気虚</h2>
+  <label><input type="checkbox"> 疲れやすい</label>
+  <label><input type="checkbox"> 食後すぐに眠くなる</label>
+  <label><input type="checkbox"> 風邪をひきやすい</label>
+  <label><input type="checkbox"> 下痢をしやすい</label>
+  <label><input type="checkbox"> 顔色が白っぽい</label>
+  <label><input type="checkbox"> 暑くなくても汗をかきやすい</label>
+  <label><input type="checkbox"> 肌のハリがない</label>
+  <label><input type="checkbox"> 手足が冷えやすい</label>
+  <label><input type="checkbox"> 動くとすぐ疲れて息切れしやすい</label>
+  <label><input type="checkbox"> 胃腸が弱く、胃もたれしやすい</label>
+</div>
+
+<div class="section" data-type="気滞">
+  <h2>気滞</h2>
+  <label><input type="checkbox"> イライラしやすく怒りっぽい</label>
+  <label><input type="checkbox"> ため息をよくつく</label>
+  <label><input type="checkbox"> お腹や脇腹が張る</label>
+  <label><input type="checkbox"> 肩こりや頭痛が多い</label>
+  <label><input type="checkbox"> 緊張しやすくストレスをためやすい</label>
+  <label><input type="checkbox"> 喉や胸がつかえた感じがする</label>
+  <label><input type="checkbox"> 息が深く吸えない感じがする</label>
+  <label><input type="checkbox"> 寝起きが悪い</label>
+  <label><input type="checkbox"> 息苦しさを感じる</label>
+  <label><input type="checkbox"> 便秘気味、または下痢と便秘を繰り返す</label>
+</div>
+
+<div class="section" data-type="血虚">
+  <h2>血虚</h2>
+  <label><input type="checkbox"> 夢をよく見る</label>
+  <label><input type="checkbox"> 寝つきが悪い</label>
+  <label><input type="checkbox"> 目が疲れやすい、ショボショボする</label>
+  <label><input type="checkbox"> 唇や爪の色が淡く、割れやすい</label>
+  <label><input type="checkbox"> 動悸がする</label>
+  <label><input type="checkbox"> 顔色が白くツヤがない</label>
+  <label><input type="checkbox"> めまいや立ちくらみがある</label>
+  <label><input type="checkbox"> 手足が痺れたり、つりやすい</label>
+  <label><input type="checkbox"> 冷えを感じやすい</label>
+  <label><input type="checkbox"> 髪が乾燥して抜けやすい</label>
+</div>
+
+<div class="section" data-type="瘀血">
+  <h2>瘀血</h2>
+  <label><input type="checkbox"> シミ・そばかす・クマが気になる</label>
+  <label><input type="checkbox"> 顔色が悪い</label>
+  <label><input type="checkbox"> くすみがある</label>
+  <label><input type="checkbox"> 足の血管が浮き出る</label>
+  <label><input type="checkbox"> いつも同じところが痛む</label>
+  <label><input type="checkbox"> 肩こりや頭痛がある</label>
+  <label><input type="checkbox"> 男性は痛み、女性は経血に塊がある</label>
+  <label><input type="checkbox"> 手足が冷えやすい</label>
+  <label><input type="checkbox"> あざができやすい</label>
+  <label><input type="checkbox"> 舌や歯茎が紫っぽい</label>
+</div>
+
+<div class="section" data-type="陰虚">
+  <h2>陰虚</h2>
+  <label><input type="checkbox"> 口や喉がよく乾く</label>
+  <label><input type="checkbox"> 空咳が出る</label>
+  <label><input type="checkbox"> 寝つきが悪く、寝汗をかく</label>
+  <label><input type="checkbox"> 顔や頬がほてって赤い</label>
+  <label><input type="checkbox"> 手足がほてり、のぼせやすい</label>
+  <label><input type="checkbox"> 疲れると午後に微熱が出やすい</label>
+  <label><input type="checkbox"> 便が乾燥している</label>
+  <label><input type="checkbox"> 尿量が少ない</label>
+  <label><input type="checkbox"> 夕方から夜にだるさや微熱が出る</label>
+  <label><input type="checkbox"> 目が乾きやすい</label>
+</div>
+
+<div class="section" data-type="水滞">
+  <h2>水滞</h2>
+  <label><input type="checkbox"> むくみやすい（特に下半身）</label>
+  <label><input type="checkbox"> 下痢や軟便になりやすい</label>
+  <label><input type="checkbox"> 雨の日に体調が悪くなりやすい</label>
+  <label><input type="checkbox"> 体が重く、だるい</label>
+  <label><input type="checkbox"> めまいや車酔いしやすい</label>
+  <label><input type="checkbox"> お腹がチャポチャポ音がする</label>
+  <label><input type="checkbox"> アレルギー症状がある</label>
+  <label><input type="checkbox"> 胃がムカムカしやすい</label>
+  <label><input type="checkbox"> 舌が白く腫れぼったい</label>
+  <label><input type="checkbox"> まぶしさを感じる</label>
+</div>
+
+<button onclick="calculate()">確定</button>
+<button onclick="resetAll()" style="margin-top:10px;background:#999;">リセット</button>
+
+<div id="result" class="result" style="display:none;"></div>
+<div id="detail" class="result" style="display:none;"></div>
+
+<script>
+  const info = {
+    気虚: {
+      color: '#fff3cd',
+      feature: 'エネルギー不足で疲れやすい体質です。',
+      care: 'よく食べ、よく休み、胃腸を温めましょう。',
+      food: 'なつめ・山芋・鶏肉・かぼちゃ・米'
+    },
+    気滞: {
+      color: '#e8f5e9',
+      feature: '気の巡りが悪く、ストレスをためやすい体質です。',
+      care: '深呼吸や軽い運動で気分転換を。',
+      food: 'みかん皮・紫蘇・春菊・ミント・玉ねぎ'
+    },
+    血虚: {
+      color: '#fce4ec',
+      feature: '血が不足し、栄養が行き渡りにくい体質です。',
+      care: '睡眠を大切にし、血を補う食事を。',
+      food: '黒豆・ほうれん草・レバー・クコの実・黒ごま'
+    },
+    瘀血: {
+      color: '#ede7f6',
+      feature: '血の巡りが滞りやすい体質です。',
+      care: '体を温め、同じ姿勢を避けましょう。',
+      food: '玉ねぎ・黒酢・紅花・青魚・生姜'
+    },
+    陰虚: {
+      color: '#e3f2fd',
+      feature: '体の潤いが不足し、ほてりやすい体質です。',
+      care: '夜更かしを避け、潤いを補いましょう。',
+      food: '白きくらげ・豆腐・梨・百合根・はちみつ'
+    },
+    水滞: {
+      color: '#f1f8e9',
+      feature: '体に余分な水分がたまりやすい体質です。',
+      care: '冷たい飲食を控え、軽く汗をかきましょう。',
+      food: 'はと麦・とうもろこし・小豆・生姜・ねぎ'
+    }
+  };
+
+  function calculate() {
+    const sections = document.querySelectorAll('.section');
+    const counts = {};
+
+    sections.forEach(section => {
+      const type = section.dataset.type;
+      const checked = section.querySelectorAll('input:checked').length;
+      counts[type] = checked;
+    });
+
+    const max = Math.max(...Object.values(counts));
+    const resultTypes = Object.keys(counts).filter(t => counts[t] === max && max > 0);
+
+    const resultDiv = document.getElementById('result');
+    const detailDiv = document.getElementById('detail');
+
+    if (resultTypes.length === 0) {
+      resultDiv.textContent = 'チェック項目を選択してください。';
+      detailDiv.style.display = 'none';
+    } else {
+      resultDiv.innerHTML = 'あなたの体質：' + resultTypes.map(t => `${t}（${counts[t]}個）`).join('、');
+      detailDiv.innerHTML = resultTypes.map(t => `
+        <div style="background:${info[t].color};padding:12px;border-radius:6px;margin-top:10px;">
+          <strong>あなたの体質の特徴（${t}）</strong><br>${info[t].feature}<br><br>
+          <strong>おすすめ養生</strong><br>${info[t].care}<br><br><strong>おすすめ食材</strong><br>${info[t].food}
+        </div>
+      `).join('');
+      detailDiv.style.display = 'block';
+    }
+    resultDiv.style.display = 'block';
+  }
+
+  function resetAll() {
+    document.querySelectorAll('input[type=checkbox]').forEach(cb => cb.checked = false);
+    document.getElementById('result').style.display = 'none';
+    document.getElementById('detail').style.display = 'none';
+  }
+</script>
+
+</body>
+</html>
